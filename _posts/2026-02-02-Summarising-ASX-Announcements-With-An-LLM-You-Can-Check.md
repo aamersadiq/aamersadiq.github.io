@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Summarising ASX Announcements With an LLM You Can Check"
+title: "LLM Summaries You Can Trust"
 date: 2026-02-02
 last_modified_at: 2026-02-02
 categories: [ai, architecture]
