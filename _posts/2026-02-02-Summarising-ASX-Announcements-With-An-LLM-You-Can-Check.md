@@ -232,4 +232,12 @@ The repo also has the longer write-ups:
 - [A guide to Langfuse](https://github.com/aamersadiq/pdf-summaries/blob/main/docs/LANGFUSE.md): for anyone new to it.
 - [Architecture](https://github.com/aamersadiq/pdf-summaries/blob/main/docs/ARCHITECTURE.md): how the parts fit together.
 
-The model wrote good summaries from the first run. Tracing and evaluations are how we could show it, and how we'll know if that ever changes.
+## Final thoughts
+
+Calling an LLM is now the easy part of a project like this. Trusting what comes back is the real work, and that trust has to be earned with evidence.
+
+Tracing shows you what happened. Evaluations tell you whether it was good enough. Together they turn "it looks fine to me" into something you can measure, explain and improve, and they let you change a prompt or a model with confidence.
+
+If you're starting your own LLM project, you don't need all of this on day one. Collect ten real documents, write down what a good answer must include, and check every change against them. You'll learn more from that than from any amount of prompt tweaking.
+
+Thanks for reading. If you try the solution or have a different way of testing LLM output, I'd be glad to hear about it.
